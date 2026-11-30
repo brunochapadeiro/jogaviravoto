@@ -58,7 +58,7 @@ item("bases", "/bases", "Bases de dados para todo mundo", "Base dos Dados, gráf
      "fatos", "leitura", ["celular"], mais=["congresso"], tags="base dos dados nexo gráficos hubpolítico hub político dados abertos ibge tse câmara senado transparência pesquisa")
 item("big-techs", "/big-techs", "PL das Big Techs, explicado", "O PL 4.675/2025 dá ao Cade regras próprias para as maiores plataformas digitais: o que muda, quem defende, quem critica e quando vota. Com 8 cards.",
      "congresso", "leitura", mais=["fatos"], dest=True, tags="big techs plataformas cade concorrência pl 4675 google meta amazon redes algoritmo")
-item("ajuste-fiscal", "/ajuste-fiscal", "Ajuste fiscal, explicado", "O PLP 299/2026: o que muda nos gastos e nos benefícios fiscais, o que fica protegido, salário mínimo, saúde e o debate. Com 8 cards.",
+item("ajuste-fiscal", "/ajuste-fiscal", "Ajuste fiscal, explicado", "A Lei Complementar 239/2026 (antes PLP 299/2026), sancionada em 24/11: o que muda nos gastos e nos benefícios fiscais, o que fica protegido, salário mínimo, saúde e o debate. Com 8 cards.",
      "bolso", "leitura", mais=["congresso"], dest=True, tags="ajuste fiscal plp 299 arcabouço gastos meta superávit salário mínimo saúde educação bolsa família benefícios fiscais moretti")
 item("semana", "/semana", "Placar da semana", "O que a Câmara e o Senado votaram e como votou cada partido. Sai às segundas, depois de conferido.",
      "congresso", "dados", tags="semana votação plenário partido placar")
