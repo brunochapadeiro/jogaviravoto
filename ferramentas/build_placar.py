@@ -3,7 +3,7 @@ Portátil: roda daqui (build) ou da pasta ferramentas/ do repositório, com marc
 Uso: python3 build_placar.py --dados placar.json --site <pasta public do site> --saida <pasta> [--resumos resumos.json] [--cards]
 resumos.json (opcional, escrito na revisão de segunda): {"manchete": "...", "destaques": ["sen:PEC-221-2019", ...],
   "resumos": {"sen:PEC-221-2019": "Fim da escala 6x1: ..."}}"""
-import argparse, collections, html, json, shutil, sys, zipfile
+import argparse, collections, html, json, re, shutil, sys, zipfile
 from pathlib import Path
 
 AQUI = Path(__file__).parent
@@ -93,7 +93,9 @@ def grupos(vs):
     out = []
     for k, lst in g.items():
         merito = [v for v in lst if not requerimento(v)] or lst
-        rep = merito[-1]
+        # votação principal (texto-base) antes de destaques e emendas ("Mantido o texto" não é o resultado da proposta)
+        principal = [v for v in merito if not re.search(r"^mantido o texto|emenda|^(aprovad|rejeitad)[oa]s? (o|os) destaque", v["descricao"].lower())]
+        rep = (principal or merito)[-1]
         s, n = rep["cont"]["sim"], rep["cont"]["nao"]
         disputa = 1 - abs(s - n) / max(1, s + n)
         out.append(dict(chave=k, rep=rep, todas=lst, n=len(lst), score=PESO.get(rep["tipo"], 5) + 20 * disputa - (40 if requerimento(rep) else 0)))
