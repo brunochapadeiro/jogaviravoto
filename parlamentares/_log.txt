@@ -1,7 +1,7 @@
 câmara 2023 votações do plenário: 1086
 câmara 2024 votações do plenário: 2144
 câmara 2025 votações do plenário: 2041
-câmara 2026 votações do plenário: 1633
+câmara 2026 votações do plenário: 1671
 deputados: 648
 histórico 0
 histórico 100
