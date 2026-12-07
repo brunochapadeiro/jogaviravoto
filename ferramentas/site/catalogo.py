@@ -56,7 +56,7 @@ item("comparar", "/cruzar#ce", "Compare os estados", "Escolha dois dados quaisqu
      tags="comparar estados cruzar ibge desemprego renda informalidade gini população urna eleitos bancada gráfico tabela")
 item("bases", "/bases", "Bases de dados para todo mundo", "Base dos Dados, gráficos do Nexo, HubPolítico e as fontes oficiais: quem organiza, o que têm e como usar em 3 passos.",
      "fatos", "leitura", ["celular"], mais=["congresso"], tags="base dos dados nexo gráficos hubpolítico hub político dados abertos ibge tse câmara senado transparência pesquisa")
-item("big-techs", "/big-techs", "PL das Big Techs, explicado", "O PL 4.675/2025 dá ao Cade regras próprias para as maiores plataformas digitais: o que muda, quem defende, quem critica e quando vota. Com 8 cards.",
+item("big-techs", "/big-techs", "PL das Big Techs, explicado", "O PL 4.675/2025 dá ao Cade regras próprias para as maiores plataformas digitais: aprovado na Câmara em 3/12 por 311 a 160 e agora no Senado: o que muda, quem defende, quem critica e o que falta. Com 8 cards.",
      "congresso", "leitura", mais=["fatos"], dest=True, tags="big techs plataformas cade concorrência pl 4675 google meta amazon redes algoritmo")
 item("ajuste-fiscal", "/ajuste-fiscal", "Ajuste fiscal, explicado", "A Lei Complementar 239/2026 (antes PLP 299/2026), sancionada em 24/11: o que muda nos gastos e nos benefícios fiscais, o que fica protegido, salário mínimo, saúde e o debate. Com 8 cards.",
      "bolso", "leitura", mais=["congresso"], dest=True, tags="ajuste fiscal plp 299 arcabouço gastos meta superávit salário mínimo saúde educação bolsa família benefícios fiscais moretti")
@@ -146,12 +146,12 @@ item("materiais", "/jogos#materiais", "Todos os materiais da campanha", "Baralho
 
 # Participe: campanhas e canais de fora do site (não são órgãos públicos: dizemos quem organiza)
 item("bets", "https://betsnuncamais.com.br/", "#BetsNuncaMais: abaixo-assinado contra a volta das bets",
-     "A MP 1.394/2026, de 25/9, proibiu as apostas de quota fixa. No STF, a associação das empresas de apostas pede a suspensão da MP (ADI 8027); o relator, ministro Luiz Fux, fez audiência pública em 3/11 e, em 8/11, a pedido da PGR, suspendeu os processos sobre a MP nas outras instâncias até o STF decidir. O julgamento ainda não tem data. No Congresso, a MP foi prorrogada por 60 dias (ato no Diário Oficial de 11/11) e vale até 5/3/2027, se não for votada antes. O abaixo-assinado pede que a proibição continue, o fim do patrocínio das bets e tratamento público para quem se viciou. Pede nome, e-mail e CPF.",
-     "bolso", "campanha", externo=True, quem="Organiza: Instituto Conhecimento Liberta. Conferido em 16/11/2026.",
+     "A MP 1.394/2026, de 25/9, proibiu as apostas de quota fixa. No STF, a associação das empresas de apostas pede a suspensão da MP (ADI 8027); o relator, ministro Luiz Fux, fez audiência pública em 3/11 e, em 8/11, a pedido da PGR, suspendeu os processos sobre a MP nas outras instâncias até o STF decidir. O julgamento ainda não tem data. No Congresso, a MP foi prorrogada por 60 dias (ato no Diário Oficial de 11/11) e vale até 4/3/2027; até 7/12, a comissão mista que analisa a MP não tinha sido instalada. O abaixo-assinado pede que a proibição continue, o fim do patrocínio das bets e tratamento público para quem se viciou. Pede nome, e-mail e CPF.",
+     "bolso", "campanha", externo=True, quem="Organiza: Instituto Conhecimento Liberta. Conferido em 16/11/2026; prazo da MP conferido no Congresso Nacional em 7/12/2026.",
      tags="bets apostas jogo vício abaixo-assinado petição stf participe campanha")
 item("oficina-obs", "https://observatoriosaudementaltrabalho.com/v-oficina-do-observatorio-nacional-de-saude-mental-e-trabalho-2026/",
      "V Oficina do Observatório Nacional de Saúde Mental e Trabalho",
-     "De 1º a 4/12/2026, na Unicamp, em Campinas (SP), com o tema “Fortalecendo a participação e inclusão dos trabalhadores e trabalhadoras como protagonistas”. Inscrição pela plataforma Even3, a partir da página do evento.",
+     "Marcada para 1º a 4/12/2026, na Unicamp, em Campinas (SP), com o tema “Fortalecendo a participação e inclusão dos trabalhadores e trabalhadoras como protagonistas”. A data já passou; a página do evento é do Observatório.",
      "trabalho", "evento", externo=True, quem="Organiza: Observatório Nacional de Saúde Mental e Trabalho. Conferido em 16/11/2026.",
      tags="saúde mental trabalho observatório oficina evento unicamp campinas participe")
 item("antirracista", "https://whatsapp.com/channel/0029Vb92L295Ui2P899ACd1k", "Exército Antirracista",
