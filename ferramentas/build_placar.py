@@ -94,7 +94,7 @@ def grupos(vs):
     for k, lst in g.items():
         merito = [v for v in lst if not requerimento(v)] or lst
         # votação principal (texto-base) antes de destaques e emendas ("Mantido o texto" não é o resultado da proposta)
-        principal = [v for v in merito if not re.search(r"^mantido o texto|emenda|^(aprovad|rejeitad)[oa]s? (o|os) destaque", v["descricao"].lower())]
+        principal = [v for v in merito if not re.search(r"^mantido o texto|^suprimido o texto|^aprovada a preferência|emenda(?! à constitui)|^(aprovad|rejeitad)[oa]s? (o|os) destaque", v["descricao"].lower())]
         rep = (principal or merito)[-1]
         s, n = rep["cont"]["sim"], rep["cont"]["nao"]
         disputa = 1 - abs(s - n) / max(1, s + n)
@@ -193,7 +193,7 @@ def bloco_destaque(gr, res, outros, pagina=False):
     for g2 in outros:
         if g2["chave"].split(":", 1)[1] == gr["chave"].split(":", 1)[1] and g2["chave"] != gr["chave"]:
             v2 = g2["rep"]
-            outra = f'<p class="cd-x2">No {CASA[v2["casa"]]}: {"aprovada" if v2["aprovada"] else "rejeitada"} por {v2["cont"]["sim"]} a {v2["cont"]["nao"]} ({dia(v2["data"])}).</p>'
+            outra = f'<p class="cd-x2">{"Na" if v2["casa"] == "cam" else "No"} {CASA[v2["casa"]]}: {"aprovada" if v2["aprovada"] else "rejeitada"} por {v2["cont"]["sim"]} a {v2["cont"]["nao"]} ({dia(v2["data"])}).</p>'
     minimo = 1 if pagina else (12 if v["casa"] == "cam" else 2)
     rot_g = f"Como votou cada partido: {v['rotulo']}, {CASA[v['casa']]}"
     if pagina:
