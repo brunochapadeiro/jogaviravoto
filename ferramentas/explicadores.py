@@ -1,4 +1,4 @@
-"""Conteúdo das páginas explicativas (gerador: explicador.py). Situação em 7/12/2026 (Big Techs) e 30/11/2026 (ajuste fiscal).
+"""Conteúdo das páginas explicativas (gerador: explicador.py). Situação em 21/12/2026 (Big Techs) e 30/11/2026 (ajuste fiscal).
 Regras: fonte em tudo; número antes do adjetivo; fato separado de opinião (opinião sempre com quem diz); nada inventado."""
 
 CSS_EXTRA = """<style>
@@ -20,6 +20,9 @@ html.feed .cd-nums.dois b { font-size:8cqw; }
 </style>"""
 
 CAMARA_PL = "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562481"
+SEN_PL = "https://www25.senado.leg.br/web/atividade/materias/-/materia/176925"
+CADE16 = "https://www.gov.br/cade/pt-br/assuntos/noticias/senado-aprova-pl-dos-mercados-digitais-que-cria-nova-superintendencia-no-cade-1"
+TELE16 = "https://teletime.com.br/16/12/2026/senado-aprova-pl-dos-mercados-digitais-para-regulacao-de-big-techs/"
 FORUM = "https://revistaforum.com.br/politica/pl-das-big-techs/"
 TVSIM = "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/15/camara-vota-regulacao-big-techs-pressao-casa-branca"
 DACRE = "https://diariodoacre.com.br/big-techs-veem-risco-de-interferencia-em-algoritmos-e-inseguranca-juridica-em-projeto-que-a-camara-pode-votar-na-terca/"
@@ -39,8 +42,8 @@ BIG = dict(
     og=("PL das Big Techs", "Congresso · explicado", "O que muda com o PL 4.675/2025", "Concorrência nas plataformas digitais: o que diz o texto, quem defende, quem critica e o que falta."),
     h1="PL das Big Techs <span>(PL 4.675/2025)</span>",
     sub="O projeto dá ao Cade, o órgão que defende a concorrência, regras próprias para as maiores plataformas digitais. O que muda, o que não muda, quem defende, quem critica e o que falta.",
-    atual="Situação em 7/12/2026: a Câmara aprovou o projeto em 3/12, por 311 votos a 160 (2 abstenções), rejeitou os destaques no mesmo dia e mandou o texto ao Senado.",
-    data_txt="7/12/2026",
+    atual="Situação em 21/12/2026: o Senado aprovou o projeto em 16/12, por 39 votos a 34, sem mudar o texto da Câmara (311 a 160 em 3/12). Agora ele vai à sanção ou veto do presidente.",
+    data_txt="21/12/2026",
     atalhos=[("frase", "Em uma frase"), ("quem", "Quem entra"), ("muda", "O que muda"), ("conteudo", "É sobre conteúdo?"),
              ("debate", "Quem defende e quem critica"), ("fora", "Pressão de fora"), ("caminho", "Próximos passos")],
     secoes=[
@@ -52,7 +55,7 @@ BIG = dict(
         f"""  <section class="forma" id="quem" aria-labelledby="quem-t" style="--c:#2D6A2E;--ce:#93D896"><h2 id="quem-t">Quem entra na regra</h2>
     <ul class="nums"><li><b>R$ 50 bi</b><span class="t">de faturamento por ano no mundo</span><span class="f">referência do parecer do relator</span></li>
     <li><b>R$ 5 bi</b><span class="t">de faturamento por ano no Brasil</span><span class="f">referência do parecer do relator</span></li></ul>
-    <p>Passar desses valores <b>não enquadra automaticamente</b>. O Cade decide, com decisão fundamentada, se a empresa é um “agente econômico de relevância sistêmica em mercados digitais”. Pelo texto aprovado na Câmara, ela precisa reunir os seis pontos ao mesmo tempo:</p>
+    <p>Passar desses valores <b>não enquadra automaticamente</b>. O Cade decide, com decisão fundamentada, se a empresa é um “agente econômico de relevância sistêmica em mercados digitais”. Pelo texto aprovado na Câmara e mantido pelo Senado, ela precisa reunir os seis pontos ao mesmo tempo:</p>
     <ul><li>mercado de vários lados (quem usa e quem anuncia ou vende)</li><li>efeito de rede (quanto mais gente usa, mais difícil sair)</li><li>empresa que atua em vários elos e monta um “ecossistema”</li>
     <li>dependência de terceiros (lojas, apps, criadores)</li><li>controle e cruzamento de dados</li><li>controle do acesso a esse ecossistema</li></ul>
     <p class="fte">Fontes: {L(FORUM, 'Revista Fórum')}; {L(DACRE, 'Diário do Acre')}; texto aprovado: {L(AGBR, 'Agência Brasil, reproduzida pela CUT (3/12/2026)')} e {L(FOLPE, 'Folha de Pernambuco (3/12/2026)')}.</p></section>""",
@@ -84,11 +87,13 @@ BIG = dict(
     <li><b>17/11/2026:</b> a votação no plenário da Câmara é adiada, sem consenso entre as bancadas.</li>
     <li><b>23/11/2026:</b> o relator apresenta nova versão do parecer. Segundo O Antagonista, ela exige pelo menos 4 das 6 características para o enquadramento, limita as obrigações que o Cade pode impor às ligadas ao serviço que motivou o enquadramento e proíbe o Cade de impor obrigações que violem a liberdade de expressão.</li>
     <li><b>3/12/2026:</b> a Câmara rejeita o pedido de adiamento (277 votos a 166) e aprova o texto por 311 a 160, com 2 abstenções. Na versão final, a empresa precisa reunir os seis critérios, e não só quatro. Os destaques são rejeitados no mesmo dia.</li>
-    <li><b>Agora:</b> o texto está no Senado. Se o Senado mudar o texto, volta à Câmara. No fim, sanção ou veto do presidente.</li></ol>
+    <li><b>16/12/2026:</b> o Senado aprova o projeto por 39 votos a 34, sem mudar o texto. Relator no Senado: Veneziano Vital do Rêgo (MDB-PB).</li>
+    <li><b>Agora:</b> o texto vai à sanção do presidente, que pode sancionar tudo ou vetar trechos. Vetos voltam ao Congresso.</li></ol>
     <p>Como votou cada partido vai aparecer no <a href="/semana">Placar da semana</a>. Quer cobrar? Veja <a href="/quem-cobrar">de quem cobrar cada coisa</a> e <a href="/parlamentares">a ficha de cada parlamentar</a>.</p>
-    <p class="fte">Fontes: {L(CAMARA_PL, 'Câmara, ficha do PL 4.675/2025')}; {L(TVSIM, 'TV Sim (15/11/2026)')}; {L(FORUM, 'Revista Fórum')}; adiamento: {L(GAZBT, 'Gazeta do Povo (17/11/2026)')} e {L(DPBT, 'Diario de Pernambuco (17/11/2026)')}; nova versão e nova data: {L(ANTAG, 'O Antagonista (25/11/2026)')} e {L(PBAG, 'PB Agora (25/11/2026)')}; votação de 3/12: {L(CAMARA_PL, 'Câmara, dados abertos das votações')}, {L(AGBR, 'Agência Brasil, reproduzida pela CUT (3/12/2026)')} e {L(FOLPE, 'Folha de Pernambuco (3/12/2026)')}.</p></section>""",
+    <p class="fte">Fontes: {L(CAMARA_PL, 'Câmara, ficha do PL 4.675/2025')}; {L(TVSIM, 'TV Sim (15/11/2026)')}; {L(FORUM, 'Revista Fórum')}; adiamento: {L(GAZBT, 'Gazeta do Povo (17/11/2026)')} e {L(DPBT, 'Diario de Pernambuco (17/11/2026)')}; nova versão e nova data: {L(ANTAG, 'O Antagonista (25/11/2026)')} e {L(PBAG, 'PB Agora (25/11/2026)')}; votação de 3/12: {L(CAMARA_PL, 'Câmara, dados abertos das votações')}, {L(AGBR, 'Agência Brasil, reproduzida pela CUT (3/12/2026)')} e {L(FOLPE, 'Folha de Pernambuco (3/12/2026)')}; Senado, 16/12: {L(SEN_PL, 'Senado Federal, dados abertos da votação')}, {L(CADE16, 'Cade (16/12/2026)')} e {L(TELE16, 'Teletime (16/12/2026)')}.</p></section>""",
     ],
     fontes=[
+        f"Aprovação no Senado em 16/12 (39 a 34, sem mudança no texto; vai à sanção): {L(SEN_PL, 'Senado Federal, matéria e dados abertos da votação do PL 4.675/2025')}; {L(CADE16, 'Cade, “Senado aprova PL dos mercados digitais, que cria nova superintendência no Cade” (16/12/2026)')}; {L(TELE16, 'Teletime, “Senado aprova PL dos Mercados Digitais para regulação de big techs” (16/12/2026)')}.",
         f"Tramitação e ementa: {L(CAMARA_PL, 'Câmara dos Deputados, ficha do PL 4.675/2025')} (consultada em 16/11/2026).",
         f"Adiamento de 17/11: {L(GAZBT, 'Gazeta do Povo, “Sem consenso, votação do PL das Big Techs é adiada na Câmara” (17/11/2026)')}; {L(DPBT, 'Diario de Pernambuco, “Votação do PL das big techs deverá ficar para a próxima semana, diz Hugo Motta” (17/11/2026)')}.",
         f"Nova versão do parecer (23/11) e votação marcada para 1º/12: {L(ANTAG, 'O Antagonista, “Motta define com relator data para votação do PL das big techs” (25/11/2026)')}; {L(PBAG, 'PB Agora, “Hugo e relator acertam votação do PL das big techs para 1º de dezembro” (25/11/2026)')}.",
@@ -97,9 +102,9 @@ BIG = dict(
         f"Urgência (276 a 186), carta dos economistas, pressão dos EUA, posições a favor e contra: {L(TVSIM, 'TV Sim, “Câmara vota regulação das big techs sob pressão da Casa Branca” (15/11/2026)')}.",
     ],
     cards=[
-        dict(tipo="capa", rotulo="Capa: PL das Big Techs", alt="O que é o PL 4.675/2025, aprovado na Câmara em 3/12 e agora no Senado.",
-             fonte="Fontes em cada card: Câmara dos Deputados e imprensa",
-             html='<p class="cd-t">PL das Big Techs</p><p class="cd-s">O que é o PL 4.675/2025, aprovado na Câmara em 3/12 e agora no Senado.</p><p class="cd-x">O que muda, quem entra, quem defende, quem critica e o que vem depois.</p><p class="cd-s2">Passe para o lado →</p>'),
+        dict(tipo="capa", rotulo="Capa: PL das Big Techs", alt="O que é o PL 4.675/2025, aprovado na Câmara e no Senado e enviado à sanção.",
+             fonte="Fontes em cada card: Câmara dos Deputados, Senado Federal e imprensa",
+             html='<p class="cd-t">PL das Big Techs</p><p class="cd-s">O que é o PL 4.675/2025: Câmara aprovou em 3/12, Senado em 16/12. Vai à sanção.</p><p class="cd-x">O que muda, quem entra, quem defende, quem critica e o que vem depois.</p><p class="cd-s2">Passe para o lado →</p>'),
         dict(rotulo="Em uma frase", alt="O projeto dá ao Cade poder de impor obrigações às maiores plataformas antes de um abuso, e não só depois.",
              fonte="Fonte: Câmara dos Deputados, PL 4.675/2025",
              html='<p class="ff-tag dado">EM UMA FRASE</p><p class="cd-t2">O Cade passa a poder criar regras para as maiores plataformas antes de um abuso, e não só depois.</p><p class="cd-x">Cade é o órgão federal que defende a concorrência. O projeto muda a lei da concorrência (Lei 12.529/2011).</p><p class="cd-x2">Autor: governo federal (set./2025). Relator: Aliel Machado (PV-PR).</p>'),
@@ -118,23 +123,23 @@ BIG = dict(
         dict(rotulo="Pressão de fora", alt="Relatório do USTR em abril, pedido de retaliação de 20 republicanos em julho, e o tema no tarifaço.",
              fonte="Fonte: TV Sim, 15/11/2026, com informações da CNN Brasil",
              html='<p class="ff-tag alerta">PRESSÃO DE FORA</p><ul class="cd-lst anos"><li><b>Abril de 2026</b>O projeto entra no relatório de barreiras comerciais do governo dos EUA (USTR)</li><li><b>Julho de 2026</b>20 congressistas republicanos pedem retaliação contra o Brasil</li><li><b>Tarifaço</b>Segundo a CNN Brasil, o tema entrou na negociação entre os dois países</li></ul>'),
-        dict(tipo="fim", rotulo="Próximos passos", alt="Urgência aprovada por 276 a 186 em 18/3; votação de 17/11 adiada; aprovado em 3/12 por 311 a 160; agora no Senado, depois sanção ou veto.",
-             fonte="Fontes: Câmara dos Deputados (dados abertos); TV Sim, 15/11/2026; Gazeta do Povo, 17/11/2026; Agência Brasil, 3/12/2026",
-             html='<p class="cd-t2">E agora?</p><ul class="cd-lst anos"><li><b>18/3: urgência aprovada</b>276 votos a 186</li><li><b>17/11: votação adiada</b>sem consenso entre as bancadas</li><li><b>3/12: aprovado na Câmara</b>311 votos a 160, 2 abstenções</li><li><b>Agora: Senado</b>se mudar, volta à Câmara; no fim, sanção ou veto</li></ul><p class="cd-s2">O que muda, o debate e as fontes:<span class="ff-url" style="font-size:3.1cqw">vigieademocracia.brunochapadeiro.workers.dev/big-techs</span></p>'),
+        dict(tipo="fim", rotulo="Próximos passos", alt="Urgência aprovada por 276 a 186 em 18/3; aprovado na Câmara em 3/12 por 311 a 160; no Senado em 16/12 por 39 a 34; agora, sanção ou veto.",
+             fonte="Fontes: Câmara dos Deputados e Senado Federal (dados abertos); TV Sim, 15/11/2026; Agência Brasil, 3/12/2026; Cade, 16/12/2026",
+             html='<p class="cd-t2">E agora?</p><ul class="cd-lst anos"><li><b>18/3: urgência aprovada</b>276 votos a 186</li><li><b>3/12: aprovado na Câmara</b>311 votos a 160, 2 abstenções</li><li><b>16/12: aprovado no Senado</b>39 votos a 34, sem mudar o texto</li><li><b>Agora: sanção</b>o presidente sanciona ou veta trechos</li></ul><p class="cd-s2">O que muda, o debate e as fontes:<span class="ff-url" style="font-size:3.1cqw">vigieademocracia.brunochapadeiro.workers.dev/big-techs</span></p>'),
     ],
-    whatsapp=("PL das Big Techs (PL 4.675/2025): a Câmara aprovou o projeto em 3/12, por 311 votos a 160 (2 abstenções), e o texto foi ao Senado.\n\n"
+    whatsapp=("PL das Big Techs (PL 4.675/2025): a Câmara aprovou o projeto em 3/12 (311 votos a 160) e o Senado em 16/12 (39 a 34), sem mudanças. Agora vai à sanção do presidente.\n\n"
               "O que é: o Cade, órgão que defende a concorrência, passa a poder impor obrigações às maiores plataformas digitais antes de um abuso, e não só depois. "
               "A referência é faturar mais de R$ 50 bi no mundo ou R$ 5 bi no Brasil por ano, e o Cade decide caso a caso.\n\n"
               "O que muda, quem defende, quem critica e próximos passos, com fonte: https://vigieademocracia.brunochapadeiro.workers.dev/big-techs"),
     legenda=("PL DAS BIG TECHS: O QUE É E O QUE MUDA\n\n"
-             "A Câmara aprovou o PL 4.675/2025 em 3/12, por 311 votos a 160 (2 abstenções); agora o texto está no Senado. Em resumo:\n\n"
+             "A Câmara aprovou o PL 4.675/2025 em 3/12 (311 votos a 160) e o Senado em 16/12 (39 a 34), sem mudar o texto; agora vai à sanção. Em resumo:\n\n"
              "• O Cade, órgão que defende a concorrência, passa a poder impor obrigações às maiores plataformas digitais antes de um abuso, e não só depois.\n"
              "• Referência: faturamento de R$ 50 bi por ano no mundo ou R$ 5 bi no Brasil. Não enquadra sozinha: o Cade decide caso a caso.\n"
              "• Obrigações: mostrar regras, ranqueamento, preços e taxas; avisar antes de mudar as regras; não favorecer o próprio produto; portabilidade de dados.\n"
              "• A favor: governo, 22 economistas (carta de 13/11), Idec, Artigo 19, Data Privacy Brasil. Contra ou com ressalvas: Conselho Digital (Amazon, Google, Meta e outras), ALAI, parte do centrão e da oposição.\n"
-             "• A urgência passou por 276 a 186 em março. Se o Senado mudar o texto, ele volta à Câmara.\n\n"
+             "• A urgência passou por 276 a 186 em março. O presidente pode sancionar tudo ou vetar trechos; os vetos voltam ao Congresso.\n\n"
              "Tudo com fonte no site (link na bio): vigieademocracia.brunochapadeiro.workers.dev/big-techs\n"
-             "Fontes: Câmara dos Deputados; Revista Fórum; TV Sim (15/11/2026); Diário do Acre; O Antagonista (25/11/2026); Agência Brasil (3/12/2026). Feito com auxílio de IA (Claude).\n"
+             "Fontes: Câmara dos Deputados; Revista Fórum; TV Sim (15/11/2026); Diário do Acre; O Antagonista (25/11/2026); Agência Brasil (3/12/2026); Senado Federal; Cade (16/12/2026). Feito com auxílio de IA (Claude).\n"
              "© 2026 Prof. Bruno Chapadeiro · CC BY-NC-SA 4.0\n\n"
              "#DeOlhoNoCongresso #BigTechs #PL4675"),
 )
