@@ -1,7 +1,7 @@
 câmara 2023 votações do plenário: 1086
 câmara 2024 votações do plenário: 2144
 câmara 2025 votações do plenário: 2041
-câmara 2026 votações do plenário: 1909
+câmara 2026 votações do plenário: 2805
 deputados: 649
 histórico 0
 histórico 100
@@ -14,11 +14,11 @@ ceap câmara 2023
 ceap câmara 2024
 ceap câmara 2025
 ceap câmara 2026
-senadores com exercício na legislatura: 107
+senadores com exercício na legislatura: 108
 senado 2023 141
 senado 2024 236
 senado 2025 364
-senado 2026 446
+senado 2026 452
 ceaps 2023
 ceaps 2024
 ceaps 2025
