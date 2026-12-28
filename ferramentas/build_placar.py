@@ -188,7 +188,7 @@ def bloco_destaque(gr, res, outros, pagina=False):
     opo = v["orient"].get("Oposição") or ""
     ori = ""
     if gov or opo:
-        ori = '<p class="cd-x2">Orientação' + (f' do governo: <b>{E(gov)}</b>' if gov else '') + (' · ' if gov and opo else '') + (f'da oposição: <b>{E(opo)}</b>' if opo else '') + "</p>"
+        ori = '<p class="cd-x2">Orientação' + (f' do governo: <b>{E(gov)}</b>' if gov else '') + (' · ' if gov and opo else '') + (f'{"" if gov else " "}da oposição: <b>{E(opo)}</b>' if opo else '') + "</p>"
     outra = ""
     for g2 in outros:
         if g2["chave"].split(":", 1)[1] == gr["chave"].split(":", 1)[1] and g2["chave"] != gr["chave"]:
